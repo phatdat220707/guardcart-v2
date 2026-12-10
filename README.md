@@ -6,6 +6,8 @@ Real LLM tool calls use a configurable Chat Completions gateway. Products, merch
 
 **[Public demo on Render Free](https://guardcart-v2.onrender.com/)** — manual catalogue and policy/checkout workflow; AI is disabled on this hosted instance. Free hosting can sleep and resets local data on restart/redeploy. See [deployment verification and limits](docs/render-free-deployment.md). Run locally with a configured provider key to use the real AI workflows below.
 
+**[48-second live AI walkthrough](docs/guardcart-live-ai-demo.mp4)** — a live model extracts the requirements, then the manual catalogue shows how the backend blocks an over-budget quote and requires approval for simulated checkout.
+
 ## Run locally
 
 Python 3.11+. From this project directory in Windows PowerShell:
