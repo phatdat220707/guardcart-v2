@@ -86,7 +86,7 @@ Reports record hashes, per-case checks, failures, attempts and latency in ignore
 
 Latest local evidence: **182 Python tests in the pinned environment**, **12 JavaScript tests**, and sampled [desktop/mobile browser QA](docs/browser-qa-2026-11-17.md), including real AI request recovery. The separate application evaluation reached **16/16 after one size-handling repair**; its initial run was 15/16. Reports and limits are preserved in the [verification snapshot](docs/verification-2026-11-17.md). Browser QA used three additional provider attempts; it did not repeat the benchmark.
 
-The private [GitHub repository](https://github.com/phatdat220707/guardcart-v2) runs Windows/Linux Python 3.11/3.14 checks and a Docker build/HTTP smoke job. See [current CI runs](https://github.com/phatdat220707/guardcart-v2/actions/workflows/ci.yml) and the [first-run findings](docs/github-ci.md). The initial Windows failure exposed OS-dependent JavaScript MIME types; the server now sets explicit asset types and tests that case.
+[GitHub Actions](https://github.com/phatdat220707/guardcart-v2/actions/workflows/ci.yml) runs Windows/Linux Python 3.11/3.14 checks and a Docker build/HTTP smoke job. See the [first-run findings](docs/github-ci.md) for the asset MIME-type regression covered by the suite.
 
 Additional demos (use the same virtual environment):
 
@@ -106,7 +106,7 @@ The last two require the local server. The Agent smoke permits up to four metere
 - Attempt limits are not a verified USD spending cap. Gateway token/credit reports are not assumed to equal dollars paid. Resetting the database resets local quotas.
 - Anonymous sessions expire after 24 hours by default and have no account recovery. Browser storage contains workspace IDs; the bearer cookie is HttpOnly. Chat history is stored in local SQLite for context.
 - SQLite is used by this single-instance demo. On Render Free it is ephemeral; persistent production storage, account authentication and distributed throttling remain future work.
-- Sampled local desktop/mobile and public HTTPS manual flows passed. Repeatable browser CI, full accessibility, actual-device and long-term hosting checks remain outstanding. The repository is private and the demo URL is public.
+- Sampled local desktop/mobile and public HTTPS manual flows passed. Repeatable browser CI, full accessibility, actual-device and long-term hosting checks remain outstanding.
 
 ## Source map
 
